@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef2f7; color: #172033; overflow-wrap: anywhere; }
+header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 0 16px; background: #fff; border-bottom: 1px solid #dce3ed; }
+h1 { font-size: 22px; } h2 { font-size: 17px; margin: 0; }
+main { max-width: 600px; margin: auto; padding: 12px; }
+.card { background: #fff; border-radius: 16px; padding: 16px; margin-bottom: 12px; }
+.auth { max-width: 360px; margin: 10vh auto; display: grid; gap: 12px; }
+input, textarea { width: 100%; min-width: 0; padding: 10px 14px; border: 1px solid #cfd8e5; border-radius: 10px; font: inherit; }
+textarea { min-height: 80px; margin: 12px 0; resize: vertical; }
+button { border: 0; background: #eef2f7; color: inherit; padding: 9px 16px; border-radius: 20px; font: inherit; cursor: pointer; white-space: nowrap; }
+button:disabled { opacity: .5; cursor: default; }
+.primary { background: #1976d2; color: #fff; }
+.link { background: none; color: #1976d2; white-space: normal; }
+.liked { color: #d6245a; }
+nav { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 12px; }
+nav button { background: #fff; } nav .active { background: #1976d2; color: #fff; }
+.row { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+.between { justify-content: space-between; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: #1976d2; color: #fff; display: grid; place-items: center; }
+img { display: block; max-width: 100%; border-radius: 12px; margin: 8px auto; }
+.text { white-space: pre-wrap; }
+.muted { color: #66748a; font-size: 13px; }
+.error { color: #c62828; }
